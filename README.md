@@ -49,7 +49,8 @@ A second view, **Employee Records**, lists all employee details, including depar
 ### Overview Dashboard
 
 <p align="center">
-  <img src="https://files.oaiusercontent.com/file_00000000c71c720693723285c8155794" alt="Overview Dashboard" width="800" />
+  <img width="1431" height="826" alt="Overview" src="https://github.com/user-attachments/assets/104d4b83-0b1d-4159-8b1b-406bfb416e6f" />
+
 </p>
 
 *Displays overall workforce insights including hires, terminations, departments, locations, and salary analysis.*
@@ -57,7 +58,8 @@ A second view, **Employee Records**, lists all employee details, including depar
 ### Employee Records Dashboard
 
 <p align="center">
-  <img src="https://files.oaiusercontent.com/file_000000002628720697a2f9eb1f8d62bd" alt="Employee Records Dashboard" width="800" />
+ <img width="1412" height="817" alt="Details" src="https://github.com/user-attachments/assets/c49cc406-f32a-47c7-8f1a-413f2007447a" />
+
 </p>
 
 *Shows detailed employee information with filters by gender, department, education, and employment status.*
@@ -75,8 +77,8 @@ A second view, **Employee Records**, lists all employee details, including depar
 
 ## 👤 Author
 
-**Madan N** — Data Analyst
-📧 [madan23112002@gmail.com](mailto:madan23112002@gmail.com)
+**Madan N** — Data Analyst <br />
+📧 [madan23112002@gmail.com](mailto:madan23112002@gmail.com)  <br />
 💼 [LinkedIn](https://www.linkedin.com/in/madan-n-4a1a80327/)
 
 ---
